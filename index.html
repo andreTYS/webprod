@@ -7,7 +7,7 @@
   <title>UNAM Minas · PERUMIN 38 · 2027</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Sora:wght@400;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="styles.css"/>
 </head>
 <body>
@@ -16,7 +16,11 @@
 <header class="navbar" id="navbar">
   <div class="container nav-inner">
     <a href="#inicio" class="logo">
-      <div class="logo-emblem">M</div>
+      <div class="logo-emblem">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+        </svg>
+      </div>
       <div class="logo-text">
         <span class="logo-top">UNAM <span class="logo-accent">MINAS</span></span>
         <span class="logo-bottom">PERUMIN 38 · 2027</span>
@@ -26,11 +30,11 @@
       <span></span><span></span><span></span>
     </button>
     <nav class="nav-links" id="navLinks">
-      <a href="#concurso">El Concurso</a>
-      <a href="#equipo">El Equipo</a>
+      <a href="#concurso">Concurso</a>
+      <a href="#equipo">Equipo</a>
       <a href="#plan">Plan 11M</a>
       <a href="#reto">El Reto</a>
-      <a href="#unete" class="nav-cta">Únete</a>
+      <a href="#unete" class="nav-cta">Únete →</a>
     </nav>
   </div>
 </header>
@@ -38,46 +42,80 @@
 <!-- ── HERO ───────────────────────────────────────────────────────────── -->
 <section class="hero" id="inicio">
   <div class="hero-bg">
+    <div class="hero-mesh"></div>
+    <div class="hero-noise"></div>
     <div class="hero-grid"></div>
-    <div class="hero-glow glow-1"></div>
-    <div class="hero-glow glow-2"></div>
   </div>
   <div class="container hero-content">
     <div class="hero-badge">
-      <span class="badge-dot"></span>
-      Preparación activa · Noviembre 2026
+      <span class="badge-pulse"></span>
+      <span class="badge-text">ACTIVO · NOV 2026</span>
     </div>
     <h1 class="hero-title">
       Rumbo a<br/>
       <span class="hero-highlight">PERUMIN 38</span>
     </h1>
-    <p class="hero-sub">Concurso de Diseño y Planeamiento de Mina</p>
+    <p class="hero-sub">Concurso de Diseño y Planeamiento de Mina · SME Sección Perú</p>
     <p class="hero-desc">
-      El equipo de la <strong>Escuela Profesional de Ingeniería de Minas — UNAM Moquegua</strong>
-      compite en el concurso más importante de planeamiento minero estudiantil del Perú.
-      Arequipa, 20–24 de setiembre de 2027.
+      El equipo de la <strong>EP Ingeniería de Minas — UNAM Moquegua</strong>
+      compite en el concurso más exigente de planeamiento minero estudiantil del Perú.
+      Arequipa, 20–24 setiembre 2027.
     </p>
     <div class="hero-stats">
       <div class="hstat">
-        <strong>2023</strong>
-        <span>UNAM llegó a la final nacional</span>
+        <strong class="stat-num" data-count="2023">2023</strong>
+        <span>UNAM en la final</span>
       </div>
       <div class="hstat-divider"></div>
       <div class="hstat">
-        <strong>14+</strong>
-        <span>Universidades participantes en 2025</span>
+        <strong class="stat-num" data-suffix="+">14</strong>
+        <span>Universidades rivales</span>
       </div>
       <div class="hstat-divider"></div>
       <div class="hstat">
-        <strong>11</strong>
+        <strong class="stat-num">11</strong>
         <span>Meses de preparación</span>
+      </div>
+      <div class="hstat-divider"></div>
+      <div class="hstat">
+        <strong class="stat-num" data-suffix="#">1</strong>
+        <span>Objetivo: ganar</span>
       </div>
     </div>
     <div class="hero-ctas">
-      <a href="#unete" class="btn-primary">Únete al Equipo</a>
-      <a href="#concurso" class="btn-ghost">Conoce el Concurso</a>
+      <a href="#unete" class="btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        Únete al Equipo
+      </a>
+      <a href="#concurso" class="btn-ghost">Ver el Concurso</a>
     </div>
   </div>
+
+  <!-- Tech strip -->
+  <div class="hero-strip">
+    <div class="strip-track">
+      <span>Maptek Vulcan</span><span class="strip-dot">◆</span>
+      <span>Datamine Studio</span><span class="strip-dot">◆</span>
+      <span>Deswik CAD</span><span class="strip-dot">◆</span>
+      <span>Whittle 4D</span><span class="strip-dot">◆</span>
+      <span>GEOVIA Surpac</span><span class="strip-dot">◆</span>
+      <span>MineLib</span><span class="strip-dot">◆</span>
+      <span>Python</span><span class="strip-dot">◆</span>
+      <span>AutoCAD Mine</span><span class="strip-dot">◆</span>
+      <span>Leapfrog</span><span class="strip-dot">◆</span>
+      <span>SME NI 43-101</span><span class="strip-dot">◆</span>
+      <!-- duplicate for seamless loop -->
+      <span>Maptek Vulcan</span><span class="strip-dot">◆</span>
+      <span>Datamine Studio</span><span class="strip-dot">◆</span>
+      <span>Deswik CAD</span><span class="strip-dot">◆</span>
+      <span>Whittle 4D</span><span class="strip-dot">◆</span>
+      <span>GEOVIA Surpac</span><span class="strip-dot">◆</span>
+      <span>MineLib</span><span class="strip-dot">◆</span>
+      <span>Python</span><span class="strip-dot">◆</span>
+      <span>AutoCAD Mine</span><span class="strip-dot">◆</span>
+    </div>
+  </div>
+
   <a href="#concurso" class="scroll-hint" aria-label="Ir abajo">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
       <polyline points="6 9 12 15 18 9"/>
@@ -89,28 +127,34 @@
 <section class="section" id="concurso">
   <div class="container">
     <div class="section-header">
-      <span class="label-tag">El Concurso</span>
+      <span class="label-tag">/ 01 · El Concurso</span>
       <h2>¿Qué es el Concurso SME de PERUMIN?</h2>
-      <p class="section-desc">La <strong>Sección Perú de la Society for Mining, Metallurgy &amp; Exploration (SME)</strong> organiza el concurso de planeamiento minero más exigente para estudiantes universitarios del país, dentro de la Convención Minera PERUMIN.</p>
+      <p class="section-desc">La <strong>Sección Perú de la Society for Mining, Metallurgy &amp; Exploration (SME)</strong> organiza el concurso de planeamiento minero más exigente para estudiantes universitarios del Perú, dentro de la Convención Minera PERUMIN.</p>
     </div>
     <div class="cards-grid three">
-      <div class="card card-dark">
-        <div class="card-icon">📋</div>
+      <div class="card card-glass">
+        <div class="card-icon-wrap icon-cyan">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        </div>
         <h3>Fase 1 · A distancia</h3>
-        <p>El equipo recibe datos de sondajes de un yacimiento real o ficticio y entrega un <strong>estudio de prefactibilidad completo</strong>: geología, optimización de tajo, diseño, secuenciamiento, economía y aspectos socioambientales.</p>
+        <p>El equipo recibe datos de sondajes de un yacimiento real y entrega un <strong>estudio de prefactibilidad completo</strong>: geología, optimización de tajo, diseño, secuenciamiento, economía y aspectos socioambientales.</p>
         <div class="card-tag">2–4 semanas</div>
       </div>
-      <div class="card card-dark">
-        <div class="card-icon">🏛️</div>
+      <div class="card card-glass card-featured">
+        <div class="card-icon-wrap icon-gold">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
         <h3>Fase 2 · Defensa en Arequipa</h3>
         <p>Los mejores equipos acuden a PERUMIN y defienden su estudio ante <strong>líderes de la industria minera</strong>, incluyendo el CEO de la SME y un director de empresa. Se evalúa solución, presentación y respuesta a preguntas.</p>
-        <div class="card-tag">1 día · presencial</div>
+        <div class="card-tag card-tag-gold">1 día · presencial</div>
       </div>
-      <div class="card card-dark">
-        <div class="card-icon">🏆</div>
+      <div class="card card-glass">
+        <div class="card-icon-wrap icon-purple">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+        </div>
         <h3>PERUMIN 38 · 2027</h3>
-        <p>La próxima edición se celebra del <strong>20 al 24 de setiembre de 2027</strong> en el Campo Ferial Cerro Juli, Arequipa. Lema: «Integración y formalización para el desarrollo regional». UNAM ya llegó a la final en 2023.</p>
-        <div class="card-tag">Arequipa</div>
+        <p>La próxima edición se celebra del <strong>20 al 24 de setiembre de 2027</strong> en el Campo Ferial Cerro Juli, Arequipa. Lema: «Integración y formalización para el desarrollo regional».</p>
+        <div class="card-tag">Arequipa, Perú</div>
       </div>
     </div>
 
@@ -154,7 +198,7 @@
           <div class="tl-dot tl-dot-gold"></div>
           <div class="tl-content">
             <strong>PERUMIN 38 — <span class="highlight-gold">Nuestro objetivo: ganar</span></strong>
-            <p>Con 11 meses de preparación, el equipo UNAM buscará la victoria.</p>
+            <p>Con 11 meses de preparación sistemática, el equipo UNAM buscará la victoria.</p>
           </div>
         </div>
       </div>
@@ -166,15 +210,13 @@
 <section class="section section-dark" id="reto">
   <div class="container">
     <div class="section-header">
-      <span class="label-tag">El Reto</span>
+      <span class="label-tag">/ 02 · El Reto</span>
       <h2>Qué evalúa el jurado</h2>
-      <p class="section-desc">El jurado evalúa <strong>capacidad técnica, creatividad, viabilidad económica y defensa oral</strong> ante líderes de la industria. Cada criterio tiene un peso específico basado en la rúbrica internacional de la SME.</p>
+      <p class="section-desc">El jurado evalúa <strong>capacidad técnica, creatividad, viabilidad económica y defensa oral</strong> ante líderes de la industria. Rúbrica internacional de la SME.</p>
     </div>
     <div class="rubric-grid">
       <div class="rubric-item">
-        <div class="rubric-bar">
-          <div class="rubric-fill" style="--w:15%"></div>
-        </div>
+        <div class="rubric-bar"><div class="rubric-fill" style="--w:15%"></div></div>
         <div class="rubric-info">
           <strong>Plan de minado</strong>
           <span class="rubric-pct">15%</span>
@@ -182,9 +224,7 @@
         <p>Pit final justificado, fases operativas, ley de corte, plan de producción año a año, botaderos y stocks.</p>
       </div>
       <div class="rubric-item">
-        <div class="rubric-bar">
-          <div class="rubric-fill" style="--w:15%"></div>
-        </div>
+        <div class="rubric-bar"><div class="rubric-fill" style="--w:15%"></div></div>
         <div class="rubric-info">
           <strong>Procesamiento</strong>
           <span class="rubric-pct">15%</span>
@@ -192,9 +232,7 @@
         <p>Diagrama de flujo coherente con la mineralogía, recuperaciones sustentadas y capacidad de planta.</p>
       </div>
       <div class="rubric-item">
-        <div class="rubric-bar">
-          <div class="rubric-fill" style="--w:15%"></div>
-        </div>
+        <div class="rubric-bar"><div class="rubric-fill" style="--w:15%"></div></div>
         <div class="rubric-info">
           <strong>Presentación del informe</strong>
           <span class="rubric-pct">15%</span>
@@ -202,9 +240,7 @@
         <p>Resumen ejecutivo de una página, mensajes claros, todo el equipo participa, respuestas precisas.</p>
       </div>
       <div class="rubric-item">
-        <div class="rubric-bar">
-          <div class="rubric-fill rubric-fill-orange" style="--w:10%"></div>
-        </div>
+        <div class="rubric-bar"><div class="rubric-fill rubric-fill-orange" style="--w:10%"></div></div>
         <div class="rubric-info">
           <strong>Ambiental y social</strong>
           <span class="rubric-pct">10%</span>
@@ -212,9 +248,7 @@
         <p>Línea base, agua, relaves, botaderos, cierre, relación con comunidades y mineros informales, permisos.</p>
       </div>
       <div class="rubric-item">
-        <div class="rubric-bar">
-          <div class="rubric-fill rubric-fill-orange" style="--w:10%"></div>
-        </div>
+        <div class="rubric-bar"><div class="rubric-fill rubric-fill-orange" style="--w:10%"></div></div>
         <div class="rubric-info">
           <strong>Evaluación económica</strong>
           <span class="rubric-pct">10%</span>
@@ -222,9 +256,7 @@
         <p>Flujo de caja post-impuestos y regalías peruanas, VAN, TIR, período de recuperación, CAPEX, OPEX y sensibilidad.</p>
       </div>
       <div class="rubric-item">
-        <div class="rubric-bar">
-          <div class="rubric-fill rubric-fill-orange" style="--w:10%"></div>
-        </div>
+        <div class="rubric-bar"><div class="rubric-fill rubric-fill-orange" style="--w:10%"></div></div>
         <div class="rubric-info">
           <strong>Criterio y supuestos</strong>
           <span class="rubric-pct">10%</span>
@@ -292,76 +324,94 @@
 <section class="section" id="equipo">
   <div class="container">
     <div class="section-header">
-      <span class="label-tag">El Equipo</span>
+      <span class="label-tag">/ 03 · El Equipo</span>
       <h2>6 roles, un solo objetivo</h2>
-      <p class="section-desc">El equipo ganador de 2025 combinó estudiantes de Geología, Metalurgia y Minas. Buscamos <strong>6 integrantes</strong> más un docente asesor, cada uno con un rol principal y un respaldo.</p>
+      <p class="section-desc">Combinamos estudiantes de Geología, Metalurgia y Minas. Buscamos <strong>6 integrantes</strong> más un docente asesor, cada uno con un rol principal y un respaldo.</p>
     </div>
     <div class="roles-grid">
       <div class="role-card">
-        <div class="role-icon role-blue">🎯</div>
+        <div class="role-header">
+          <div class="role-icon role-blue">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          </div>
+          <span class="role-num">01</span>
+        </div>
         <h3>Líder de proyecto</h3>
         <p>Coordina el equipo, integra el informe y dirige la defensa oral ante el jurado.</p>
         <div class="role-skills">
-          <span>Planeamiento de minas</span>
-          <span>Gestión de proyectos</span>
-          <span>Oratoria</span>
+          <span>Planeamiento</span><span>Gestión</span><span>Oratoria</span>
         </div>
-        <div class="role-backup">Respaldo: Economía</div>
+        <div class="role-backup">↩ Respaldo: Economía</div>
       </div>
       <div class="role-card">
-        <div class="role-icon role-teal">🗺️</div>
+        <div class="role-header">
+          <div class="role-icon role-teal">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <span class="role-num">02</span>
+        </div>
         <h3>Geólogo modelador</h3>
         <p>Maneja la base de datos, dominios geológicos y construye el modelo de bloques y recursos.</p>
         <div class="role-skills">
-          <span>Geología</span>
-          <span>Geoestadística</span>
-          <span>Leapfrog / Datamine</span>
+          <span>Geología</span><span>Geoestadística</span><span>Leapfrog</span>
         </div>
-        <div class="role-backup">Respaldo: Planificador</div>
+        <div class="role-backup">↩ Respaldo: Planificador</div>
       </div>
       <div class="role-card">
-        <div class="role-icon role-orange">⛏️</div>
+        <div class="role-header">
+          <div class="role-icon role-orange">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <span class="role-num">03</span>
+        </div>
         <h3>Planificador de tajo</h3>
         <p>Optimización de pit, diseño de fases operativas, reservas y ley de corte.</p>
         <div class="role-skills">
-          <span>Diseño de minas</span>
-          <span>Whittle / Deswik</span>
-          <span>Ley de corte</span>
+          <span>Diseño de minas</span><span>Whittle</span><span>Deswik</span>
         </div>
-        <div class="role-backup">Respaldo: Programador</div>
+        <div class="role-backup">↩ Respaldo: Programador</div>
       </div>
       <div class="role-card">
-        <div class="role-icon role-purple">💻</div>
+        <div class="role-header">
+          <div class="role-icon role-purple">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <span class="role-num">04</span>
+        </div>
         <h3>Programador y flota</h3>
         <p>Secuencia LOM, diseño de botaderos, ciclos de acarreo y número de equipos.</p>
         <div class="role-skills">
-          <span>Operaciones mineras</span>
-          <span>Deswik Sched</span>
-          <span>Python</span>
+          <span>Operaciones</span><span>Deswik Sched</span><span>Python</span>
         </div>
-        <div class="role-backup">Respaldo: Planificador</div>
+        <div class="role-backup">↩ Respaldo: Planificador</div>
       </div>
       <div class="role-card">
-        <div class="role-icon role-green">🏭</div>
+        <div class="role-header">
+          <div class="role-icon role-green">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+          </div>
+          <span class="role-num">05</span>
+        </div>
         <h3>Procesos e infraestructura</h3>
         <p>Planta de procesamiento, recuperaciones, relaves, agua y energía.</p>
         <div class="role-skills">
-          <span>Metalurgia</span>
-          <span>Concentración</span>
-          <span>Relaves</span>
+          <span>Metalurgia</span><span>Concentración</span><span>Relaves</span>
         </div>
-        <div class="role-backup">Respaldo: ESG</div>
+        <div class="role-backup">↩ Respaldo: ESG</div>
       </div>
       <div class="role-card">
-        <div class="role-icon role-gold">💰</div>
+        <div class="role-header">
+          <div class="role-icon role-gold">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <span class="role-num">06</span>
+        </div>
         <h3>Economía, ESG y legal</h3>
         <p>Flujo de caja, riesgos, permisos, aspectos sociales, ambientales y cierre de mina.</p>
         <div class="role-skills">
-          <span>Evaluación de proyectos</span>
-          <span>Legislación minera</span>
-          <span>Excel / VAN-TIR</span>
+          <span>Proyectos</span><span>Legislación</span><span>VAN-TIR</span>
         </div>
-        <div class="role-backup">Respaldo: Líder</div>
+        <div class="role-backup">↩ Respaldo: Líder</div>
       </div>
     </div>
   </div>
@@ -371,15 +421,15 @@
 <section class="section section-dark" id="plan">
   <div class="container">
     <div class="section-header">
-      <span class="label-tag">Plan de Preparación</span>
+      <span class="label-tag">/ 04 · Plan de Preparación</span>
       <h2>11 meses para ganar</h2>
       <p class="section-desc">Noviembre 2026 → Setiembre 2027. Seis etapas con objetivos claros y entregables concretos.</p>
     </div>
     <div class="plan-timeline">
       <div class="plan-step">
         <div class="plan-phase phase-0">
-          <div class="plan-phase-label">Etapa 0</div>
-          <div class="plan-phase-dates">Nov – Dic 2026</div>
+          <div class="plan-phase-label">E0</div>
+          <div class="plan-phase-dates">Nov–Dic 2026</div>
         </div>
         <div class="plan-content">
           <h3>Organización</h3>
@@ -389,8 +439,8 @@
       </div>
       <div class="plan-step">
         <div class="plan-phase phase-1">
-          <div class="plan-phase-label">Etapa 1</div>
-          <div class="plan-phase-dates">Dic 2026 – Abr 2027</div>
+          <div class="plan-phase-label">E1</div>
+          <div class="plan-phase-dates">Dic–Abr 2027</div>
         </div>
         <div class="plan-content">
           <h3>Fundamentos y software</h3>
@@ -400,8 +450,8 @@
       </div>
       <div class="plan-step">
         <div class="plan-phase phase-2">
-          <div class="plan-phase-label">Etapa 2</div>
-          <div class="plan-phase-dates">Mar – May 2027</div>
+          <div class="plan-phase-label">E2</div>
+          <div class="plan-phase-dates">Mar–May 2027</div>
         </div>
         <div class="plan-content">
           <h3>Caso integral n.° 1</h3>
@@ -411,8 +461,8 @@
       </div>
       <div class="plan-step">
         <div class="plan-phase phase-3">
-          <div class="plan-phase-label">Etapa 3</div>
-          <div class="plan-phase-dates">May – Jul 2027</div>
+          <div class="plan-phase-label">E3</div>
+          <div class="plan-phase-dates">May–Jul 2027</div>
         </div>
         <div class="plan-content">
           <h3>Caso integral n.° 2</h3>
@@ -422,8 +472,8 @@
       </div>
       <div class="plan-step">
         <div class="plan-phase phase-4">
-          <div class="plan-phase-label">Etapa 4</div>
-          <div class="plan-phase-dates">Jun – Ago 2027</div>
+          <div class="plan-phase-label">E4</div>
+          <div class="plan-phase-dates">Jun–Ago 2027</div>
         </div>
         <div class="plan-content">
           <h3>Simulacros de defensa</h3>
@@ -433,39 +483,42 @@
       </div>
       <div class="plan-step">
         <div class="plan-phase phase-5">
-          <div class="plan-phase-label">Etapas 5–6</div>
-          <div class="plan-phase-dates">Ago – Set 2027</div>
+          <div class="plan-phase-label">E5–6</div>
+          <div class="plan-phase-dates">Ago–Set 2027</div>
         </div>
         <div class="plan-content">
           <h3>Fase 1 real + Defensa en Arequipa</h3>
-          <p>Ejecutar el plan con el caso oficial. Luego la Fase 2 presencial en PERUMIN 38, Arequipa. ¡Ganar el concurso!</p>
+          <p>Ejecutar el plan con el caso oficial. Luego la Fase 2 presencial en PERUMIN 38, Arequipa.</p>
           <div class="plan-deliverable">🏆 PERUMIN 38 · 20–24 set. 2027</div>
         </div>
       </div>
     </div>
 
     <div class="rutina-box">
-      <h3>Rutina semanal sugerida <span class="rutina-hours">8–10 horas por persona</span></h3>
+      <div class="rutina-header">
+        <h3>Rutina semanal</h3>
+        <span class="rutina-hours">8–10 hrs / persona</span>
+      </div>
       <div class="rutina-grid">
         <div class="rutina-item">
-          <div class="rutina-icon">⚙️</div>
-          <strong>Sesión técnica (3h)</strong>
+          <div class="rutina-icon">⚙</div>
+          <strong>Sesión técnica · 3h</strong>
           <p>Avanzar el caso en software, con un responsable por tema.</p>
         </div>
         <div class="rutina-item">
-          <div class="rutina-icon">🔗</div>
-          <strong>Integración (2h)</strong>
-          <p>Verificar que el modelo, el plan y la economía cuadren entre sí.</p>
+          <div class="rutina-icon">⬡</div>
+          <strong>Integración · 2h</strong>
+          <p>Verificar que el modelo, el plan y la economía cuadren.</p>
         </div>
         <div class="rutina-item">
-          <div class="rutina-icon">📚</div>
-          <strong>Lectura individual (2–3h)</strong>
+          <div class="rutina-icon">◈</div>
+          <strong>Lectura · 2–3h</strong>
           <p>Un capítulo de la bibliografía técnica de referencia.</p>
         </div>
         <div class="rutina-item">
-          <div class="rutina-icon">🎤</div>
-          <strong>Mini-defensa (1h, c/2 semanas)</strong>
-          <p>5 minutos por integrante ante el resto, con preguntas difíciles.</p>
+          <div class="rutina-icon">◎</div>
+          <strong>Mini-defensa · 1h</strong>
+          <p>5 min por integrante ante el resto, con preguntas difíciles.</p>
         </div>
       </div>
     </div>
@@ -476,7 +529,7 @@
 <section class="section" id="unete">
   <div class="container">
     <div class="section-header">
-      <span class="label-tag">Únete</span>
+      <span class="label-tag">/ 05 · Únete</span>
       <h2>Sé parte del equipo</h2>
       <p class="section-desc">Buscamos estudiantes de <strong>Ingeniería de Minas, Geología o Metalurgia</strong> de la UNAM comprometidos con la excelencia técnica. No necesitas ser el mejor — necesitas querer serlo.</p>
     </div>
@@ -484,67 +537,61 @@
       <div class="requisitos-box">
         <h3>¿Qué buscamos?</h3>
         <ul class="req-list">
-          <li>
-            <span class="req-check">✓</span>
-            Estudiante activo de EP Ingeniería de Minas (o Geología / Metalurgia)
-          </li>
-          <li>
-            <span class="req-check">✓</span>
-            Disponibilidad de 8–10 horas semanales para preparación
-          </li>
-          <li>
-            <span class="req-check">✓</span>
-            Interés real en planeamiento minero y software técnico
-          </li>
-          <li>
-            <span class="req-check">✓</span>
-            Capacidad para trabajar en equipo y bajo presión
-          </li>
-          <li>
-            <span class="req-check">✓</span>
-            Inglés técnico básico (leer bibliografía en inglés)
-          </li>
+          <li><span class="req-check">✓</span>Estudiante activo de EP Ingeniería de Minas (o Geología / Metalurgia)</li>
+          <li><span class="req-check">✓</span>Disponibilidad de 8–10 horas semanales para preparación</li>
+          <li><span class="req-check">✓</span>Interés real en planeamiento minero y software técnico</li>
+          <li><span class="req-check">✓</span>Capacidad para trabajar en equipo y bajo presión</li>
+          <li><span class="req-check">✓</span>Inglés técnico básico (leer bibliografía en inglés)</li>
         </ul>
         <div class="vacantes-info">
           <div class="vacante-num">6</div>
           <div>
             <strong>Plazas disponibles</strong>
-            <p>Más 1 docente asesor. Proceso de selección: noviembre–diciembre 2026.</p>
+            <p>+ 1 docente asesor. Proceso de selección: noviembre–diciembre 2026.</p>
           </div>
         </div>
       </div>
       <div class="contacto-box">
         <h3>Contacto</h3>
-        <p>¿Te interesa participar o tienes preguntas sobre el concurso o la preparación?</p>
+        <p>¿Te interesa participar o tienes preguntas sobre el concurso?</p>
         <div class="contact-items">
           <a href="mailto:IngMinas@unam.edu.pe" class="contact-item">
-            <span class="contact-icon">📧</span>
+            <span class="contact-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </span>
             <div>
               <strong>Escuela de Ingeniería de Minas</strong>
               <span>IngMinas@unam.edu.pe</span>
             </div>
           </a>
           <div class="contact-item">
-            <span class="contact-icon">📍</span>
+            <span class="contact-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
             <div>
               <strong>Universidad Nacional de Moquegua</strong>
               <span>Moquegua, Perú</span>
             </div>
           </div>
           <div class="contact-item">
-            <span class="contact-icon">📅</span>
+            <span class="contact-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </span>
             <div>
               <strong>Inscripción al equipo</strong>
               <span>Noviembre – Diciembre 2026</span>
             </div>
           </div>
         </div>
-        <a href="mailto:IngMinas@unam.edu.pe" class="btn-primary full-width">Escríbenos ahora</a>
+        <a href="mailto:IngMinas@unam.edu.pe" class="btn-primary full-width">Escríbenos ahora →</a>
       </div>
     </div>
 
     <div class="claves-box">
-      <h3>Las 15 claves de los equipos que ganan</h3>
+      <div class="claves-header">
+        <h3>Las 15 claves de los equipos que ganan</h3>
+        <span class="claves-badge">SME Rubric</span>
+      </div>
       <div class="claves-grid">
         <div class="clave-item"><span class="clave-num">01</span>Resumen ejecutivo que responde «¿se invierte o no?» en la primera línea</div>
         <div class="clave-item"><span class="clave-num">02</span>Tabla de supuestos con fuente en una sola página</div>
@@ -568,25 +615,32 @@
 
 <!-- ── FOOTER ──────────────────────────────────────────────────────────── -->
 <footer class="footer">
-  <div class="container footer-inner">
-    <div class="footer-brand">
-      <div class="logo">
-        <div class="logo-emblem">M</div>
-        <div class="logo-text">
-          <span class="logo-top">UNAM <span class="logo-accent">MINAS</span></span>
-          <span class="logo-bottom">PERUMIN 38 · 2027</span>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-emblem">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-top">UNAM <span class="logo-accent">MINAS</span></span>
+            <span class="logo-bottom">PERUMIN 38 · 2027</span>
+          </div>
         </div>
+        <p>EP Ingeniería de Minas · Universidad Nacional de Moquegua<br/>La UNAM ya llegó a la final. Ahora vamos por el primer lugar.</p>
       </div>
-      <p>Escuela Profesional de Ingeniería de Minas<br/>Universidad Nacional de Moquegua · Moquegua, Perú</p>
+      <nav class="footer-nav">
+        <a href="#concurso">Concurso</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#plan">Plan 11M</a>
+        <a href="#reto">El Reto</a>
+        <a href="#unete">Únete</a>
+      </nav>
     </div>
-    <nav class="footer-nav">
-      <a href="#concurso">El Concurso</a>
-      <a href="#equipo">El Equipo</a>
-      <a href="#plan">Plan 11M</a>
-      <a href="#reto">El Reto</a>
-      <a href="#unete">Únete</a>
-    </nav>
-    <p class="footer-copy">© 2026–2027 EP Ingeniería de Minas UNAM · La UNAM ya llegó a la final. Ahora vamos por el primer lugar.</p>
+    <div class="footer-bottom">
+      <span>© 2026–2027 EP Ingeniería de Minas UNAM · Moquegua, Perú</span>
+      <span class="footer-sme">SME Sección Perú · PERUMIN 38</span>
+    </div>
   </div>
 </footer>
 
